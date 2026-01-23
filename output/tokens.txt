@@ -1,0 +1,14 @@
+Step-2 :Tokenizer :
+Table of Tokens:
+Token Type                    | Token(s)
+------------------------------------------------------------
+Keywords                      | int 
+Identifiers                   | a b c main 
+Numeric Constants             | 2 3 
+Char/String Constants         | 
+Operators                     | + = 
+Symbols                       | ( ) ; { } 
+Others                        | 
+
+Tokenization :
+id1=2,id2=3,id3=id1+id2
