@@ -72,4 +72,4 @@ g++ -std=c++17 main.cpp -o compiler
 
 ## Contributing
 
-Feel free to open issues or submit pull requests to add features (e.g., more robust parsing, support for more statements, or better error messages).
+Feel free to open issues or submit pull requests to add features (e.g.,support for more statements, or better error messages).
